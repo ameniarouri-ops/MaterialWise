@@ -1,5 +1,7 @@
 # MaterialWise
 
+[![build](https://github.com/ameniarouri-ops/MaterialWise/actions/workflows/build.yml/badge.svg)](https://github.com/ameniarouri-ops/MaterialWise/actions/workflows/build.yml)
+
 **Build smarter. Spend less.**
 
 MaterialWise is a construction and renovation budget-planning MVP. It helps homeowners estimate quantities, compare material options, and understand how choices affect a project budget.
